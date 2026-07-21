@@ -3,7 +3,7 @@
 # 🕌 Masjide-e-Mustafa
 ### 🚀 Smart Mosque Management System
 
-<img src="src/img/photo1.png" width="100%">
+<img src="src/img/1a631d17-9ff7-433a-9d02-893145c985a6.png" width="100%">
 
 <br>
 
