@@ -145,31 +145,32 @@ RTL Support Included
 
 ## 🏠 Home
 
-<img src="src/img/photo2.png">
+<img src="src/img/3c6e0b16-07e6-415a-b824-72e84980a83b.jpg">
 
 ---
 
 ## 🕌 Prayer & Alarm
 
-<img src="src/img/photo3.png">
+<img src="src/img/08f16c18-15b5-432b-9428-f1d5f965dcc1.jpg">
+<img src="src/img/36e81aef-c600-4e3d-9e2f-75f8b786626a.jpg">
 
 ---
 
-## 💻 Admin Dashboard
+## 💻 Jummah Collection
 
-<img src="src/img/photo4.png">
+<img src="src/img/6dc72552-98b0-42e9-92bc-71bc9836899a.jpg">
 
 ---
 
 ## 💰 Donation Management
 
-<img src="src/img/photo5.png">
+<img src="src/img/fa8e6021-dbdc-4d06-bf5b-4036a7daebdd.jpg">
 
 ---
 
-## 📱 Mobile Preview
+## 📱 EVENT 
 
-<img src="src/img/photo6.png">
+<img src="src/img/bc0261a9-e69f-4241-9999-26ff94aa4955.jpg">
 
 ---
 
